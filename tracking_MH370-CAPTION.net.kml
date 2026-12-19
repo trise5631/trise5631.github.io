@@ -84,23 +84,51 @@ http://maps.google.com/mapfiles/kml/pal2/icon26.png</href>
 <name>ARMADA 86 05 - MH370-CAPTION.net</name>
 <description>Armada 86 05 en route to search area
 ETA: December 24
-2026-12-19 02:00Z / 2026-12-19 11:30Z</description>
+2026-12-19 00:00Z / 2026-12-19 11:30Z</description>
 <Placemark><name>Trajectory</name>
 <styleUrl>#0</styleUrl>
 <LineString>
 <coordinates>
-115.51467,-31.93335 115.4199,-31.93078 115.32476,-31.93681 115.23319,-31.94373 115.14231,-31.9606 115.05411,-31.9702 114.96679,-31.97915 114.88118,-31.9875 114.80136,-31.99645 114.7212,-32.00578 114.6404,-32.01451 114.55436,-32.02328 114.46858,-32.03235 114.38301,-32.0417 114.29896,-32.05145 114.21369,-32.0623 114.12658,-32.07285 114.03877,-32.08254 113.94446,-32.09075 113.84576,-32.10042
+115.56051,-31.96126 115.56048,-31.96124 115.56049,-31.96124 115.56048,-31.96123 115.51467,-31.93329 115.4199,-31.93078 115.32476,-31.93681 115.23319,-31.94373 115.14231,-31.9606 115.05411,-31.9702 114.96679,-31.97915 114.88118,-31.9875 114.80136,-31.99645 114.7212,-32.00578 114.6404,-32.01451 114.55436,-32.02328 114.46858,-32.03235 114.38301,-32.0417 114.29896,-32.05145 114.21369,-32.0623 114.12658,-32.07285 114.03877,-32.08254 113.94446,-32.09075 113.84576,-32.10042
 </coordinates>
 </LineString>
 </Placemark>
-<Placemark><name>2026-12-19 02:00Z -kts, -°</name>
+<Placemark><name>2026-12-19 00:00Z -kts, -°</name>
+<styleUrl>#1</styleUrl>
+<TimeStamp>
+<when>2026-12-19T00:00Z</when>
+</TimeStamp>
+<Point><coordinates>115.56051,-31.96126</coordinates></Point>
+</Placemark>
+<Placemark><name>2026-12-19 00:30Z -kts, -°</name>
+<styleUrl>#1</styleUrl>
+<TimeStamp>
+<when>2026-12-19T00:30Z</when>
+</TimeStamp>
+<Point><coordinates>115.56048,-31.96124</coordinates></Point>
+</Placemark>
+<Placemark><name>2026-12-19 01:00Z 0.0kts, -°</name>
+<styleUrl>#1</styleUrl>
+<TimeStamp>
+<when>2026-12-19T01:00Z</when>
+</TimeStamp>
+<Point><coordinates>115.56049,-31.96124</coordinates></Point>
+</Placemark>
+<Placemark><name>2026-12-19 01:30Z 0.0kts, -°</name>
+<styleUrl>#1</styleUrl>
+<TimeStamp>
+<when>2026-12-19T01:30Z</when>
+</TimeStamp>
+<Point><coordinates>115.56048,-31.96123</coordinates></Point>
+</Placemark>
+<Placemark><name>2026-12-19 02:00Z 5.7kts, 306.0°</name>
 <styleUrl>#1</styleUrl>
 <TimeStamp>
 <when>2026-12-19T02:00Z</when>
 </TimeStamp>
-<Point><coordinates>115.51467,-31.93335</coordinates></Point>
+<Point><coordinates>115.51467,-31.93329</coordinates></Point>
 </Placemark>
-<Placemark><name>2026-12-19 02:30Z -kts, -°</name>
+<Placemark><name>2026-12-19 02:30Z 9.7kts, 272.0°</name>
 <styleUrl>#1</styleUrl>
 <TimeStamp>
 <when>2026-12-19T02:30Z</when>
